@@ -1,0 +1,1 @@
+Client (React + Vite) - start with `npm install` then `npm run dev`
